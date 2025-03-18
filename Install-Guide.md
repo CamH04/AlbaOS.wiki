@@ -9,6 +9,8 @@ Can also be found at: [https://albasoftware.netlify.app/albaosdocs](https://alba
 - create a virtual hard disk (not much space will be needed at all)
 - after that it should be alright
 
+![VMWARE](https://github.com/user-attachments/assets/4c7994c5-4db0-49eb-ac83-2b0dffce2997)
+
 If you see an issue not noted in these docs, you can open an issue on [Github](https://github.com/CamH04/AlbaOS)
 
 ## Qemu 
