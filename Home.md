@@ -1,8 +1,12 @@
 Welcome to the AlbaOS wiki!
 
+![THUMB](https://github.com/user-attachments/assets/fd0f5247-27d7-4289-a441-b02331213ec3)
+*Old AlbaOS Splash Screen*
+
 # About AlbaOS
 
 AlbaOS is a 32 bit OS written from scratch by [Cameron](https://camhdeveloper.netlify.app/) where everything runs at kernel level. It is primarily written in C/C++ and x86 ASM
+
 
 # Alt Builds
 Warning: most if not all of these will not work 
